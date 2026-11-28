@@ -3,7 +3,7 @@
 **Hardware:** M4 mini 32GB · **Serving:** rapid-mlx 0.4.2 (mlx-vlm 0.4.4)  
 **Sampling:** temperature 0.7, top_p default. Qwen3-14B served with `--no-thinking` for apples-to-apples (thinking mode tested separately, see Caveats).  
 **Doc source:** Project Gutenberg *Frankenstein* truncated to ~50K tokens.  
-**Vision image:** `~/claude/lickbank-songs-portrait.png` (LickBank guitar-song library, portrait grid).  
+**Vision image:** `~/claude/archive/2026-11-27/screenshots/lickbank-songs-portrait.png` (LickBank guitar-song library, portrait grid).  
 **Judge:** Claude (via local `claude -p`).
 
 ## Results
@@ -49,9 +49,9 @@
 
 ## Files
 
-- `~/claude/bench_3axis.py` — bench runner (streaming SSE, captures content + reasoning)
-- `~/claude/judge_3axis.py` — LLM-as-judge wrapper around `claude -p`
-- `~/claude/run_3axis.sh` — orchestrator (start server / bench / swap)
-- `~/claude/bench_data/frankenstein.txt` — cached long-doc input
-- `~/claude/bench_results/*.json` — raw run + judge data
-- `~/claude/bench_results/.discarded/` — failed earlier runs (504s, empty-content streams)
+- `~/claude/lab/bench/bench_3axis.py` — bench runner (streaming SSE, captures content + reasoning)
+- `~/claude/lab/bench/judge_3axis.py` — LLM-as-judge wrapper around `claude -p`
+- `~/claude/lab/bench/run_3axis.sh` — orchestrator (start server / bench / swap)
+- `~/claude/lab/bench/bench_data/frankenstein.txt` — cached long-doc input
+- `~/claude/lab/bench/bench_results/*.json` — raw run + judge data
+- `~/claude/lab/bench/bench_results/.discarded/` — failed earlier runs (504s, empty-content streams)
