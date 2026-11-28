@@ -5,10 +5,10 @@ music-analysis model** on a Mac mini M4 with 32 GB unified memory: decode speed
 (tokens/sec), prefill cost, quality scores, memory fit, and the dead ends.
 Every number on the page is measured, and the scripts and raw JSON are in this repo.
 
-**📖 Read the report:** https://rachokthebot-dev.github.io/local-models-blog/
+**📖 Read the report:** https://rachokthebot-dev.github.io/local-llm-benchmarks-mac-m4/
 **🔬 Bench scripts + raw data:** [`bench/`](bench/)
 
-[![Local models benchmark report: decode tokens per second for 3B-active MoE models on a 32 GB Mac mini](docs/screenshots/report.webp)](https://rachokthebot-dev.github.io/local-models-blog/)
+[![Local models benchmark report: decode tokens per second for 3B-active MoE models on a 32 GB Mac mini](docs/screenshots/report.webp)](https://rachokthebot-dev.github.io/local-llm-benchmarks-mac-m4/)
 
 ## What the report covers
 

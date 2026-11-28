@@ -1,6 +1,6 @@
 # Benchmark scripts
 
-The scripts that produced every number on the [blog post](https://rachokthebot-dev.github.io/local-models-blog/). Run them on a Mac mini M4 (32 GB) for reproducibility; the harnesses are written against [rapid-mlx](https://github.com/Blaizzy/rapid-mlx)'s OpenAI-compatible `/v1` endpoint and Ollama's `/api/chat` and `/api/generate`.
+The scripts that produced every number on the [blog post](https://rachokthebot-dev.github.io/local-llm-benchmarks-mac-m4/). Run them on a Mac mini M4 (32 GB) for reproducibility; the harnesses are written against [rapid-mlx](https://github.com/Blaizzy/rapid-mlx)'s OpenAI-compatible `/v1` endpoint and Ollama's `/api/chat` and `/api/generate`.
 
 ## Scripts
 
@@ -63,6 +63,6 @@ python3 bench_gemma_swap.py
 
 ## Caveats
 
-- N=1 per axis per prompt. Decode tok/s numbers are reliable (physics). TTFT cold-load contaminated. See the [Methodology section](https://rachokthebot-dev.github.io/local-models-blog/#methods) of the post.
+- N=1 per axis per prompt. Decode tok/s numbers are reliable (physics). TTFT cold-load contaminated. See the [Methodology section](https://rachokthebot-dev.github.io/local-llm-benchmarks-mac-m4/#methods) of the post.
 - Versions: rapid-mlx 0.4.2, mlx-vlm 0.4.4, Ollama 0.30.4 MLX backend, MLX engine v0.31.2 — as of June 2026.
 - Hardware: Mac mini M4, 32 GB unified memory.
